@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Graph</title>
+<meta name="theme-color" content="#ffffff" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">Graph</div>
+    <div id="exprs"></div>
+    <button id="add" class="add-btn">+ Add expression</button>
+    <div class="hint">Examples: y=sin(x), y=x^2-3, y=2*x+1<br>Variables: x. Constants: pi, e.<br>Functions: sin cos tan asin acos atan sqrt abs ln log exp floor</div>
+  </aside>
+  <main id="main">
+    <canvas id="canvas"></canvas>
+    <div class="toolbar">
+      <button id="zin" title="Zoom in">+</button>
+      <button id="zout" title="Zoom out">&minus;</button>
+      <button id="home" title="Reset view">&#8962;</button>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
